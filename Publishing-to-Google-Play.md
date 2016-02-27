@@ -11,7 +11,7 @@
 * [ ] **Build** &rarr; **Generate Signed APK**
 * [ ] click **Reveal in Finder**
 * [ ] Browse to [Google Play Developer Console](https://play.google.com/apps/publish/)
-* [ ] click **BlabberTabber*
+* [ ] click **BlabberTabber**
 * [ ] click hamburger on top left
 * [ ] click **APK**
 * [ ] click **Upload new APK to Production**

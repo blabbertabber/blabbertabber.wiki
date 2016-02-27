@@ -1,4 +1,4 @@
-## Procedure to Publish to Google Play
+## Procedure to Release New Version of BlabberTabber
 
 1. Make sure code is formatted and bug-free
   * [ ] reformat tests, src and res/

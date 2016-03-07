@@ -28,10 +28,4 @@
   * [ ] drag-and-drop `app-release.apk` from Finder
   * [ ] update description (based on commit messages)
   * [ ] click **Publish now to Production**
-1. Update releases on GitHub
-  * [ ] browse to [BlabberTabber releases](https://github.com/blabbertabber/blabbertabber/releases)
-  * [ ] click [Draft a new release](https://github.com/blabbertabber/blabbertabber/releases/new)
-  * [ ] title is **0.8.*x***
-  * [ ] drag-and-drop `app-release.apk` from Finder
-* [ ] update description (based on commit messages)
 

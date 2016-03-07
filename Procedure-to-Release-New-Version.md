@@ -23,7 +23,6 @@
   * [ ] click **BlabberTabber**
   * [ ] update screenshots if necessary
 1. Publish signed APK
-  * [ ] click hamburger on top left
   * [ ] click **APK**
   * [ ] click **Upload new APK to Production**
   * [ ] drag-and-drop `app-release.apk` from Finder

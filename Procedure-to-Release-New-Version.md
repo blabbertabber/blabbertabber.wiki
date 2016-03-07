@@ -5,8 +5,8 @@
   * [ ] run tests
 1. Update screenshots
   * [ ] take screenshots from an emulated Nexus 6
-  * [ ] shrink a version 50% (Apple Preview can do it)
-  * [ ] add 50%-version to this issue, grab URI
+  * [ ] shrink a version 16% (Apple Preview can do it)
+  * [ ] add 16%-version to this issue, grab URI
   * [ ] update README.md with URI
 1. Bump versions:
   * [ ] in `build.gradle`, bump `versionCode`, `versionName`

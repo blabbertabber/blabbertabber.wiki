@@ -13,7 +13,7 @@
   * [ ] `git add -p`
   * [ ] `git duet-commit -v`, commit message **Bump versionName to ...**
   * [ ] `git push`
-  * [ ] tag with the new versionName: `git tag`
+  * [ ] tag with the new versionName: `git tag` x.x.x
   * [ ] `git push --tags`
 1. Build Signed APK
   * [ ] **Build** &rarr; **Generate Signed APK**

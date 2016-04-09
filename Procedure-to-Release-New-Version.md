@@ -35,4 +35,4 @@ Do **not** click the checkboxes on this page.  This is the template you will be 
   * [ ] drag-and-drop `app-release.apk` from Finder
   * [ ] update description (based on commit messages)
   * [ ] click **Publish now to Production**
-
+1. Close this Issue

@@ -1,7 +1,7 @@
 Do **not** click the checkboxes on this page.  This is the template you will be copying.
 -  Click on Edit and copy the numbered steps below.
 -  Click on the Issues tab.  Click on New Issue.  
--  Title the new issue Bump to 0.8.*x*.  Paste the numbered steps into the Issue.
+-  Title the new issue Bump to 0.9.*x*.  Paste the numbered steps into the Issue.
 
 ============ Cut and paste everything below this line ============
 

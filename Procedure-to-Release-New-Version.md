@@ -11,7 +11,7 @@ Do **not** click the checkboxes on this page.  This is the template you will be 
   * [ ] reformat tests, src and res/
   * [ ] run tests
 1. Update screenshots
-  * [ ] take screenshots from an emulated Nexus 6
+  * [ ] take screenshots from an emulated Pixel XL 25
   * [ ] shrink a version 16% (Apple Preview can do it)
   * [ ] add 16%-version to this issue, grab URI
   * [ ] update README.md with URI

@@ -20,7 +20,7 @@ Do **not** click the checkboxes on this page.  This is the template you will be 
   * [ ] `git add -p`
   * [ ] `git duet-commit -v`, commit message **Bump versionName to ...**
   * [ ] `git push`
-  * [ ] tag with the new versionName: `git tag` x.x.x
+  * [ ] tag with the new versionName: `git tag` 1.0.x
   * [ ] `git push --tags`
 1. Build Signed APK
   * [ ] **Build** &rarr; **Generate Signed APK**
@@ -28,7 +28,8 @@ Do **not** click the checkboxes on this page.  This is the template you will be 
 1. Publish to Google Play
   * [ ] browse to [Google Play Developer Console](https://play.google.com/apps/publish/)
   * [ ] click **BlabberTabber**
-  * [ ] update screenshots if necessary
+  * [ ] click **Release management &rarr; App releases &rarr; Manage production &rarr; Create Release**
+  * [ ] update screenshots if necessary: **Store presence &rarr; Store listing**
 1. Publish signed APK
   * [ ] click **APK**
   * [ ] click **Upload new APK to Production**

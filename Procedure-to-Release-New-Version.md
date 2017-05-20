@@ -29,11 +29,10 @@ Do **not** click the checkboxes on this page.  This is the template you will be 
   * [ ] browse to [Google Play Developer Console](https://play.google.com/apps/publish/)
   * [ ] click **BlabberTabber**
   * [ ] click **Release management &rarr; App releases &rarr; Manage production &rarr; Create Release**
-  * [ ] update screenshots if necessary: **Store presence &rarr; Store listing**
-1. Publish signed APK
   * [ ] click **APK**
   * [ ] click **Upload new APK to Production**
   * [ ] drag-and-drop `app-release.apk` from Finder
   * [ ] update description (based on commit messages)
   * [ ] click **Publish now to Production**
+  * [ ] update screenshots if necessary: **Store presence &rarr; Store listing**
 1. Close this Issue

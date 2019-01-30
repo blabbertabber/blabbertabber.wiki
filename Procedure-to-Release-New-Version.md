@@ -25,6 +25,7 @@ Do **not** click the checkboxes on this page.  This is the template you will be 
 1. Build Signed APK
   * [ ] **Build** &rarr; **Generate Signed APK**
   * [ ] click **Reveal in Finder**
+  * [ ] cut new releasel on GitHub <https://github.com/blabbertabber/blabbertabber/releases> and upload APK
 1. Publish to Google Play
   * [ ] browse to [Google Play Developer Console](https://play.google.com/apps/publish/)
   * [ ] click **BlabberTabber**
